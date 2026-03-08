@@ -172,7 +172,7 @@ export const ChatInterface: React.FC<ChatInterfaceProps> = (props) => {
           onOpenSettings={onOpenSettings}
           onNewChat={onNewChat}
           hasMessages={hasMessages}
-          placeholder="Type your message here..."
+          placeholder="Ask me about NHS.UK Data..."
           isStreaming={isStreaming}
           onCancelStream={isStreaming && onCancelStream ? onCancelStream : undefined}
         />

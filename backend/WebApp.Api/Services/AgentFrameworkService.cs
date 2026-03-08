@@ -657,7 +657,7 @@ public class AgentFrameworkService : IDisposable
             Id = _agentId,
             Object = "agent",
             CreatedAt = agentVersion.CreatedAt.ToUnixTimeSeconds(),
-            Name = agentVersion.Name ?? "AI Assistant",
+            Name = metadata?.GetValueOrDefault("welcomeMessage") ?? agentVersion.Name ?? "AI Assistant",
             Description = agentVersion.Description,
             Model = definition?.Model ?? string.Empty,
             Instructions = definition?.Instructions ?? string.Empty,
